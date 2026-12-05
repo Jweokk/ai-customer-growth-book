@@ -160,7 +160,17 @@ Another Tencent move redefines listing itself. On July 6, 2026, the iOS version 
 
 This distribution has walls. One observational piece records a telling contrast: a phone carrying the Doubao phone assistant can open Taobao but cannot place an order inside it, while Alibaba's Qwen can request price protection and recover the difference on the user's behalf inside Taobao — each family's entrance passes freely through its own doors, while outside entrances hit authorization at every step. The piece also warns that receiving a task is not the same as deciding whom to call: inside an enterprise, a task must clear the procurement list, identity and permissions, and business rules<sup><a href="12-appendix-a-sources.md#7-60">[7-60]</a></sup> [third-party verified]. **So "being invoked by AI" is a qualification question, not a traffic question: capabilities must be declarable, accounts authorizable, and responsibility traceable.**
 
-## 7.17 Summary
+## 7.17 CRM Steps Behind: The Chat Window Becomes the Front Office
+
+Section 7.11 described context layers being built upward by data vendors. This section covers the opposite direction: CRM stepping back, becoming the context and permission pipeline behind an AI assistant.
+
+On December 2, 2026, Salesforce and OpenAI announced ChatGPTforce: the enhanced Salesforce in ChatGPT add-on connects through a new Salesforce MCP server and ships with sales, marketing, and revenue operations skills. Employees can query the pipeline by voice, prep for meetings, edit opportunities, create campaigns, and route quote approvals; OpenAI's proactive agent "dots" keeps working with live Salesforce context after the conversation ends, monitoring key accounts, spotting support issues that need escalation, updating briefs, and finding people in Slack to confirm<sup><a href="12-appendix-a-sources.md#7-61">[7-61]</a></sup>[official claims]. The scale context given officially is ChatGPT's weekly actives above 1.2 billion; on the customer side, West Monroe saves 13,000 hours a year with automated weekly reports, and one prompt surfaced $24 million in in-flight pipeline. Also opening up are Tableau in ChatGPT, the MuleSoft MCP Bridge that turns existing APIs into governed MCP connections, and Marketing Cloud and Data 360 connections to OpenAI's ad platform; Slackbot voice capability is due in early 2027.
+
+**The significance is not "one more entrance."** CRM used to be the interface salespeople opened every day; now it sits behind the assistant, serving as the context and permission layer — whoever holds the customer data and approval rules decides what the agent may do. This is the same phenomenon as 7.11's data vendors building context layers upward, seen from two directions: one sells context as an API, the other sells context as permissions; both rest on a line that has been turned into a selling point: "every AI sales agent hits the same ceiling: it can only reason about what is already in the CRM."
+
+**The buyer-side test therefore changes.** Do not ask whether the agent can edit an opportunity inside a conversation; ask three things: is the permission chain reused or rebuilt, are approval actions logged and auditable, and after the agent finishes, does the record contain the conclusion or the process.
+
+## 7.18 Summary
 
 Three takeaways on the foundation:
 

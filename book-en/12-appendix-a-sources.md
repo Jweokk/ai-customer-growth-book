@@ -20,6 +20,10 @@
 - <a id="1-19"></a>[1-19] Bocar Dia: The Emerging AI-Native GTM Playbook: Six Models for Racing Toward a $100M Company (2025-10): https://ainativegtm.substack.com/p/the-emerging-ai-native-gtm-playbook
 - <a id="1-20"></a>[1-20] MiningLamp: Jiang Ping of MiningLamp on AI-Native Business Upgrades: A 1,500-Person "Human-Machine Collaboration" Organizational Experiment (2026-06): https://www.mininglamp.com/news/7805/
 - <a id="1-21"></a>[1-21] monday.com: Lifecycle Marketing: How Leading Brands Play It in 2026 and the Role of AI (2025-11): https://monday.com/blog/monday-campaigns/lifecycle-marketing/
+- <a id="1-22"></a>[1-22] HubSpot: Q3 2026 Earnings Call: Agent Trials Up 64% Quarter Over Quarter While NRR and Net New ARR Come Under Pressure (Stock Analysis transcript): https://stockanalysis.com/stocks/hubs/transcripts/725295-q3-2026/
+- <a id="1-23"></a>[1-23] CX Today: Salesforce Q3: 7.2 Billion Agentic Work Units, While Agentforce ARR Disappears From Results and Agents Get Metered Without a Seat: https://cxtoday.com/in-brief/salesforce-drops-agentforce-arr-from-q3-results-and-meters-agents-without-a-seat
+- <a id="1-24"></a>[1-24] CX Today: Sprinklr Sees AI-Native SKUs Near 50% Growth, and Says That's Not the Old Stuff: https://cxtoday.com/in-brief/sprinklr-sees-ai-native-skus-near-50-growth-and-says-that-s-not-the-old-stuff
+- <a id="1-25"></a>[1-25] CX Today: Genesys Cloud Hits $3 Billion ARR as AI Nears a Quarter of New Business: https://cxtoday.com/in-brief/genesys-cloud-hits-3bn-arr-as-ai-nears-a-quarter-of-new-business
 
 ## Sources for Chapter 3
 - <a id="3-01"></a>[3-01] lemlist: 11x AI Review: Worth Buying, or Overhyped Automation? (2026-08): https://www.lemlist.com/blog/11x-ai-review
@@ -190,6 +194,11 @@
 - <a id="3-164"></a>[3-164] Chukou123 (reprinting the full Sales.co first-touch dataset, April 2025 to September 2026): Grouping 1.27 Million Cold Emails: AI-Personalized Openers Produce a 0.15% Positive Reply Rate, Pure Templates 0.56%, Random Components 0.22%: https://www.chukou123.com/ai-cold-email-vs-template/
 - <a id="3-165"></a>[3-165] Explorium: After 11x Lost 70%–80% of Its Customers: the Failure Was a "Model First, Data After" Architecture: https://www.explorium.ai/blog/data-for-gtm/11x-ai-sdr-customer-loss-what-comes-next/
 - <a id="3-166"></a>[3-166] LinkedIn Help Center: About Automated Activity: Third-Party Software and Extensions That Scrape Site Data, Modify Appearance, or Automate Activity Are Not Permitted: https://www.linkedin.com/help/linkedin/answer/a1340567
+- <a id="3-167"></a>[3-167] Woodpecker: 20 Million Sales Emails: Smaller Lists Beat Larger Ones, With a 5.8% Reply Rate for Campaigns Under 50 Recipients Against 2.1%: https://woodpecker.co/blog/cold-email-statistics/
+- <a id="3-168"></a>[3-168] Weaver (K3 Labs): State of Outbound Agentic 2026: After 187 Million Outreach Emails, List Quality Rather Than Copy Is the Divide: https://www.weaver.work/blog/state-of-outbound-agentic-2026
+- <a id="3-169"></a>[3-169] lemlist: Cold Email Benchmarks: A 7.6x Divergence on the Same Channel, Decided by How You Count: https://www.lemlist.com/blog/cold-email-benchmarks
+- <a id="3-170"></a>[3-170] TopEase: 1,000 Cold Emails, One Reply: A Four-Layer Funnel Locates the Loss in Deliverability and in the Wrong Contact: https://www.topease.net/newsdetail-13166.html
+- <a id="3-171"></a>[3-171] Leadium: Are AI SDRs Worth It in 2026? The Category Is Correcting, and the Math Is Cost per Meeting: https://www.leadium.com/blog/are-ai-sdrs-worth-it
 
 ## Sources for Chapter 4
 - <a id="4-01"></a>[4-01] Bessemer Venture Partners (BVP Atlas): The AI Pricing and Monetization Playbook: How to Charge in a World Where Every Token Has a Cost (2026-02): https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook
@@ -335,6 +344,8 @@
 - <a id="5-82"></a>[5-82] Lorikeet (citing the May 2026 My AskAI snapshot): 195 Deployments Across 38 Vendors: Median Resolution Rate 70%, and a 12-Point Gap Between "Resolution" and "Automation" in the Same Dataset: https://www.lorikeetcx.ai/articles/ai-support-resolution-rate-what-the-numbers-hide-2026
 - <a id="5-83"></a>[5-83] Contact Center Pipeline: Every AI Handoff Is an Escalation — the 80% Training Graduation Line No Longer Holds, and AHT Hides Rising Talk Time: https://blog.contactcenterpipeline.com/2026/11/every-ai-handoff-is-an-escalation/
 - <a id="5-84"></a>[5-84] Zylos Research: A Handoff Transfers Working State: a Healthy Transfer Rate of 10%–15%, Four Diagnostic Metrics, and a Four-Handoff Ceiling (April 3, 2026): https://zylos.ai/research/2026-04-03-agent-to-human-handoff-patterns/
+- <a id="5-85"></a>[5-85] Decagon (Checkatrade case study): Checkatrade's Voice Agent Handles 65% of Inbound Calls and Lifts Direct Resolution From 5% to 12%: https://decagon.ai/case-studies/checkatrade
+- <a id="5-86"></a>[5-86] NiCE (press release): EnBW Goes Live With NiCE Cognigy: Four Months to Production and 62% of Customer Contacts AI-Supported: https://www.nice.com/press-releases/enbw-goes-live-with-nice-cognigy-transforming-how-energy-providers-engage-with-customers
 
 ## Sources for Chapter 6
 - <a id="6-01"></a>[6-01] ChurnZero: 2025 Customer Revenue Leadership Study: NRR Stabilizes — How Team Composition and Tech Stack Correlate with NRR: https://churnzero.com/customer-success-leadership-study/
@@ -402,6 +413,8 @@
 - <a id="6-61"></a>[6-61] GainTrace: Nine Failure Modes Behind Inaccurate Health Scores — 347 of 3,628 Platform Reviews Complain About the Same Thing, and the Root Cause Is Measuring Level Rather Than Change: https://gaintrace.com/explore/metrics/customer-health-score-accuracy-why-its-wrong
 - <a id="6-62"></a>[6-62] Adjust: 2026 Retention Benchmarks for AI Apps: 6.1% on Day 1 and 0.7% on Day 30, with 42.2-Minute Sessions for General-Purpose AI (January 2024 to September 2026): https://www.adjust.com/blog/ai-app-trends-2026/
 - <a id="6-63"></a>[6-63] Mixpanel: 2026 AI Benchmarks: Devices Up 26% While Total Events Dip Slightly, North American Stickiness at 21%, and Only Two Shapes of AI Product Success (290.8 billion events on 2.61 billion devices): https://mixpanel.com/blog/ai-benchmarks-2026/
+- <a id="6-64"></a>[6-64] Grail Computer Labs (compiling Salesforce, Sinch, and Gartner surveys): What Customer Success Agents Should Do: Adoption From 39% to 66%, and a 74% Rollback Rate: https://grail.computer/feeds/blog/ai-agents-customer-success-teams
+- <a id="6-65"></a>[6-65] Gainsight (press release via GlobeNewswire): Gainsight Proves the AI-Native Services Model for Retention as Atlas Manages Over $75M in Customer ARR: https://www.globenewswire.com/fr/news-release/2026/10/20/3384006/0/en/gainsight-proves-ai-native-services-model-for-retention-as-atlas-manages-over-75m-in-customer-arr.html
 
 ## Sources for Chapter 7
 - <a id="7-01"></a>[7-01] Tealium: 2025 State of the CDP Report: 92% of CDP Users Meet Their Goals and 84% Say the CDP Simplified AI Projects (Official Survey): https://tealium.com/resource/whitepaper/2025-state-of-the-cdp/
@@ -464,6 +477,7 @@
 - <a id="7-58"></a>[7-58] Sohu (reprinting ifanr): WeChat Publishes Its AI Ecosystem Integration Guide: Mini-Programs Can Authorize AI to Read and Operate, the Architecture Is Essentially MCP, and It Specifies Attention Weights for Interface Returns: https://www.sohu.com/a/1034203396_413981
 - <a id="7-59"></a>[7-59] IT168: Tencent's Toast Launches on iOS: One Integration Distributes to Mini-Programs, QQ, Yuanbao, and HarmonyOS, with Submissions Including Agent Skill Definitions and Model-Call Declarations: https://m.it168.com/article_6939076.html
 - <a id="7-60"></a>[7-60] Sohu: The Agent Explosion: Who Will Build the Next App Store — Your Own Entrance Passes Freely, Everyone Else's Hits Authorization at Every Step: https://m.sohu.com/a/1105291167_115128/
+- <a id="7-61"></a>[7-61] Salesforce (press release): ChatGPTforce: CRM Becomes ChatGPT's Data Layer, and Sales Edits Opportunities Inside the Conversation: https://www.salesforce.com/au/news/press-releases/2026/12/03/chatgptforce-announcement/
 
 ## Chapter 8 Sources
 - <a id="8-01"></a>[8-01] From 0 to 20 AI Agents in 10 Months: SaaStr’s Production-Deployment Playbook: https://www.saastr.com/from-zero-to-20-ai-agents-in-10-months-the-saastr-playbook-for-actually-deploying-ai-agents-that-work
@@ -863,6 +877,10 @@
 - <a id="11-106"></a>[11-106] Securities Times: UnionPay Releases the Agentic Payment Open Protocol (APOP): Five Production Verification Transactions and 19 Founding Partners at Home and Abroad: https://www.stcn.com/article/detail/3726339.html
 - <a id="11-107"></a>[11-107] 36Kr: When AI Starts Paying for You: Who Defines the Rules of Authorization — JD.com's A2P2 L0–L5 with Three-Party ARI Verification, Alipay's "AI Does Not Move Money" Per-Payment Confirmation, and WeChat's AI-Exclusive Card: https://36kr.com/p/3855975918992256
 - <a id="11-108"></a>[11-108] TMTPost: The Next Payment War Is Being Fought Inside Agents: from KYC to KYA, and One AI Agent Defrauded of $450,000 by a Fabricated Request for Help: https://www.tmtpost.com/8005970.html
+- <a id="11-109"></a>[11-109] HUMAN Security: Black Friday Agent Requests Were 124 Times Last Year's: Muse Takes 78% of Traffic, While Grok Turns 4.5% of Requests Into 17% of Orders: https://www.humansecurity.com/learn/blog/ai-agents-black-friday-cyber-monday-2026/
+- <a id="11-110"></a>[11-110] Shopify (press release, via Investing News): Shopify Merchants Power $18.1 Billion in Sales Over Black Friday and Cyber Monday, With AI-Channel Orders Up 6.6 Times: https://investingnews.com/entrepreneurship-in-action-shopify-merchants-power-18-1-billion-in-sales-over-black-friday-cyber-monday/
+- <a id="11-111"></a>[11-111] IT Brief: AI Shopping Traffic Quadruples During commercetools' Black Week, With $6.2 Billion in GMV: https://itbrief.co.nz/story/ai-shopping-traffic-quadruples-in-commercetools-black-week
+- <a id="11-112"></a>[11-112] EMARKETER (citing Adobe Analytics): AI Traffic on Cyber Monday Was Substantive, Though the Sales Impact Remains Unclear — Three Gaps in Adobe's Data: https://www.emarketer.com/content/ai-traffic-on-cyber-monday-was-substantive-though-sales-impact-remains-unclear
 
 ## Narrative Sources (Stories Used Across Chapters)
 - <a id="12-01"></a>[12-01] “AI Is a People Problem, Not a Technology Problem”: Zapier CEO Wade Foster on the Post-GPT-4 “Code Red,” All-Company Hackathons, and More: https://betweentwocoos.com/wade-foster-why-ai-adoption-is-a-people-problem/

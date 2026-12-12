@@ -200,6 +200,11 @@
 - <a id="3-170"></a>[3-170] TopEase: 1,000 Cold Emails, One Reply: A Four-Layer Funnel Locates the Loss in Deliverability and in the Wrong Contact: https://www.topease.net/newsdetail-13166.html
 - <a id="3-171"></a>[3-171] Leadium: Are AI SDRs Worth It in 2026? The Category Is Correcting, and the Math Is Cost per Meeting: https://www.leadium.com/blog/are-ai-sdrs-worth-it
 
+- <a id="3-172"></a>[3-172] Business Next (Business Next MarTech summit, Confirm Key Integrated Marketing): Field Test of GEO in Taiwan: Website Citation Rate 36% to 64%, Recommendation = Seen x Understood x Answered x Verified; a Japanese Brand Was Recommended Zero Times in 120 Answers, and the Loss Attribution from 949 Cited and Uncited Page Pairs: https://www.bnext.com.tw/article/93434/enterimc_202612
+- <a id="3-173"></a>[3-173] Bulldozer (Jordan Chenevier-Truchet): The AI SDR Bill Is Due: More Than a Dozen Clients and 10,000+ Voice Calls Produced Zero Pipeline; Human Cold Email on the Same Lists Reached 2%-3%, About 5% with Human Follow-Up: https://news.bulldozer-collective.com/p/the-ai-sdr-bill-is-due
+- <a id="3-174"></a>[3-174] Yibang Power (republished by Sina Tech): Xiaohongshu 2026 Seeding Awards: Queries Longer Than Nine Characters Up 17% Quarter over Quarter After Wendian Dian Went Live, Long-Tail Categories at 16%, Direct Messages Add One Lead per Five Users Contacted: https://finance.sina.com.cn/tech/roll/2026-08-07/doc-inimnvkm3120107.shtml
+- <a id="3-175"></a>[3-175] Marketing to China (GMA): WeChat Search as a Distribution Ledger: 27% of New Official-Account Followers and 20% of New Mini-Program Daily Actives, and the Xiaowei Agent That Finds Products in Mini-Programs and Pays: https://marketingtochina.com/how-to-use-wechat-search-seo/
+
 ## Sources for Chapter 4
 - <a id="4-01"></a>[4-01] Bessemer Venture Partners (BVP Atlas): The AI Pricing and Monetization Playbook: How to Charge in a World Where Every Token Has a Cost (2026-02): https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook
 - <a id="4-02"></a>[4-02] Genrise: AI Shopping Assistants 2026: What Rufus, Sparky, ChatGPT, and Perplexity Mean for Brands: https://genrise.ai/insights/ai-shopping-assistants-future-ecommerce
@@ -415,6 +420,8 @@
 - <a id="6-63"></a>[6-63] Mixpanel: 2026 AI Benchmarks: Devices Up 26% While Total Events Dip Slightly, North American Stickiness at 21%, and Only Two Shapes of AI Product Success (290.8 billion events on 2.61 billion devices): https://mixpanel.com/blog/ai-benchmarks-2026/
 - <a id="6-64"></a>[6-64] Grail Computer Labs (compiling Salesforce, Sinch, and Gartner surveys): What Customer Success Agents Should Do: Adoption From 39% to 66%, and a 74% Rollback Rate: https://grail.computer/feeds/blog/ai-agents-customer-success-teams
 - <a id="6-65"></a>[6-65] Gainsight (press release via GlobeNewswire): Gainsight Proves the AI-Native Services Model for Retention as Atlas Manages Over $75M in Customer ARR: https://www.globenewswire.com/fr/news-release/2026/10/20/3384006/0/en/gainsight-proves-ai-native-services-model-for-retention-as-atlas-manages-over-75m-in-customer-arr.html
+
+- <a id="6-66"></a>[6-66] Coommit (compiling Gainsight Pulse, ChartMogul, ICONIQ, OpenView and HubSpot research): The 2026 Health-Score Crisis: 67% of Churned Accounts Were Still Green 30 Days Before Cancelling, Median NRR Down to 102%, Model Accuracy Around 40%: https://coommit.com/blog/customer-health-score-2026
 
 ## Sources for Chapter 7
 - <a id="7-01"></a>[7-01] Tealium: 2025 State of the CDP Report: 92% of CDP Users Meet Their Goals and 84% Say the CDP Simplified AI Projects (Official Survey): https://tealium.com/resource/whitepaper/2025-state-of-the-cdp/
@@ -881,6 +888,10 @@
 - <a id="11-110"></a>[11-110] Shopify (press release, via Investing News): Shopify Merchants Power $18.1 Billion in Sales Over Black Friday and Cyber Monday, With AI-Channel Orders Up 6.6 Times: https://investingnews.com/entrepreneurship-in-action-shopify-merchants-power-18-1-billion-in-sales-over-black-friday-cyber-monday/
 - <a id="11-111"></a>[11-111] IT Brief: AI Shopping Traffic Quadruples During commercetools' Black Week, With $6.2 Billion in GMV: https://itbrief.co.nz/story/ai-shopping-traffic-quadruples-in-commercetools-black-week
 - <a id="11-112"></a>[11-112] EMARKETER (citing Adobe Analytics): AI Traffic on Cyber Monday Was Substantive, Though the Sales Impact Remains Unclear — Three Gaps in Adobe's Data: https://www.emarketer.com/content/ai-traffic-on-cyber-monday-was-substantive-though-sales-impact-remains-unclear
+
+- <a id="11-113"></a>[11-113] Visa Inc. (press release, April 2, 2026): Visa Defines the Next Era of Commerce as AI Becomes the Customer: 71% of Enterprises Will Optimize Products for Agents, 88% Will Open Pricing and Inventory, Only 27% of Consumers Accept Unmetered Agent Spending: https://visa.gcs-web.com/news-releases/news-release-details/visa-defines-next-era-commerce-when-ai-becomes-customer
+- <a id="11-114"></a>[11-114] PayPal: Agentic Commerce Pulse Report: 498 US Merchants Surveyed, Awareness at 91%/97%/99%, One in Three Large Enterprises Says It Is Already Affecting Business: https://pep.paypal.com/us/brc/article/agentic-commerce-pulse-report-findings
+- <a id="11-115"></a>[11-115] NielsenIQ (July 30, 2026): 120 Million AI Pay Transactions in a Single Week, but Only 8% of Consumers Have Let AI Complete a Purchase: Influence Runs Ahead of Automation: https://nielseniq.com/global/en/news-center/2026/120-million-ai-pay-transactions-in-a-single-weekai-shopping-agents-move-from-theory-to-checkout/
 
 ## Narrative Sources (Stories Used Across Chapters)
 - <a id="12-01"></a>[12-01] “AI Is a People Problem, Not a Technology Problem”: Zapier CEO Wade Foster on the Post-GPT-4 “Code Red,” All-Company Hackathons, and More: https://betweentwocoos.com/wade-foster-why-ai-adoption-is-a-people-problem/

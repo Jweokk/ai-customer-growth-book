@@ -200,7 +200,19 @@ The gap described in 6.16 was that saved time had nowhere to go. This section ad
 
 **The ladder and the pricing are two sides of the same thing.** "Outcome-based" stops being another monthly definition only when action logs and approval trails are granular enough; conversely, once an agent without tiered authorization scales up, approval degenerates into a rubber stamp. Both point to the same job action: write "who approves which step" into the process document, rather than leaving it in one person's experience.
 
-## 6.21 Summary
+## 6.21 Sixty-Seven Percent of Churned Accounts Were Still Green Thirty Days Before Cancelling
+
+6.13 described how a relationship score turns red while usage is still green, and 6.18 counted nine ways health scores fail. This section adds a set of 2026 cross-sectional numbers; read together, they point at one thing: most health scores measure whether usage is going smoothly, and this year more and more churn happens among accounts that use the product well and still do not intend to renew.
+
+Gainsight Pulse put it most directly in the first quarter of 2026: 67% of churned B2B SaaS accounts were still green on health score 30 days before cancellation. Market-level readings for the same period are no prettier: ChartMogul's 2026 benchmark puts median NRR at 102%, eight points below 110% in 2024; ICONIQ's 2026 enterprise SaaS report shows expansion revenue down 18% year over year; OpenView's 2026 benchmark says traditional health-score models predict churn with only 40% accuracy, about the same as a coin flip; and in HubSpot's State of Service 2026, 71% of customer-success leaders call their own health-score model broken or outdated<sup><a href="12-appendix-a-sources.md#6-66">[6-66]</a></sup>[third-party verified].
+
+**Three structural causes, each measurable.** The first is AI procurement review: McKinsey's 2026 enterprise technology research attributes 23% of mid-contract downgrades to an "AI consolidation review," and those buyers did not reduce usage before cutting — in the final 60 days they filled the seats they had already decided to consolidate. On this kind of churn the usage signal runs backwards. The second is a larger buying committee: Gartner's 2026 figure is a median of 11–14 decision-makers, so a champion's behavior represents only a slice. The third is mixing health scores with engagement scores: login frequency, ticket counts, and feature usage all measure contact intensity, not whether the account is still in the budget.
+
+**The reset happens in the scoring inputs.** Add decision speed (time from request to approval), coverage (how many departments use it), outcome capture (attributable business results), and executive sponsorship (whether anyone speaks for you in the room), then calibrate with backtests from score to action: after each intervention, was renewal higher than in the group that received none? A health score without a backtest is telemetry in a different color.
+
+This is the same coin as the judgment in 6.13: green says the customer is using the product, not that the customer will stay.
+
+## 6.22 Summary
 
 The AI transformation of retention and expansion is, at its core, customer success upgrading from "watching customers by hand" to "AI early warning + human judgment":
 

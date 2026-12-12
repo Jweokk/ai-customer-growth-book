@@ -10,6 +10,8 @@ A quick-reference table of the metrics commonly used in AI-powered customer life
 | CPL (cost per qualified lead) | The cost of acquiring one qualified sales lead | Blue Yonder case: fell to $145 after ABM + intent data |
 | Cold email reply rate | Share of outbound emails that receive a reply | Generally below 5% in 2026; AI templated outreach decayed 60%+ over 18 months |
 | AI SDR reply-rate decay | How the effectiveness of AI outreach changes over time | 11.2% (launch) → 4.4% (18 months) |
+| AI answer mention rate / citation rate | Share of a fixed question set in which the brand is named by an AI, or cited as a source | Never named across five platforms: 34% of B2B brands; one GEO project moved website citation rate from 36% to 64% |
+| First-position recommendation rate | Share of comparable questions where the brand ranks first in the AI answer | Engineering-photography equipment brand: 65% to 87% (single project, self-reported) |
 
 ## Conversion
 

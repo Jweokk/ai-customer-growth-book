@@ -2,6 +2,21 @@
 
 This book is a "living book"—material keeps accumulating and the version keeps growing. This appendix records what each version updated and why.
 
+## v1.0.15 (2026-12-13, weekly update)
+
+- Chapter 3 adds "Anatomy of a Loss": across 949 paired cited and uncited pages, 65.5% lost because the content did not match the question, 23.6% because machines could not read the page, and only 5.4% because the writing was weak; a Taiwan field test took website citation rate from 36% to 64%, and 12 of 34 answers that cited the site never named the brand
+- Chapter 3 adds "The Second Failure Mode of Outbound": more than 10,000 AI voice calls across a dozen clients produced zero pipeline while human cold email on the same lists reached 2%-3%; scripts are seen through in five seconds, and flagged numbers spill over into email domain deliverability
+- Chapter 3 adds "Asking Becomes Filtering": after Xiaohongshu's Wendian Dian went live, queries longer than nine characters rose 17% quarter over quarter and long-tail categories reached 16%; WeChat search contributes 27% of new official-account followers and 20% of new mini-program daily actives, and Tencent is testing the Xiaowei agent
+- Chapter 6 adds "Sixty-Seven Percent of Churned Accounts": median NRR down to 102%, health-score models predicting churn at about 40% accuracy, and 71% of customer-success leaders calling their own model broken, with three structural causes and four new scoring inputs
+- Chapter 11 adds "Two Ledgers": 88% of enterprises will open pricing and inventory to enterprise AI while only 27% of consumers accept unmetered agent spending; awareness among 498 US merchants runs 91%/97%/99%, and only about 8% of consumers have let AI complete a purchase
+- Appendix B adds mention rate, citation rate, and first-position recommendation rate
+- Appendix A adds 8 sources (3-172 to 3-175 / 6-66 / 11-113 to 11-115), synced across both languages
+
+## v1.0.14 (2026-12-06, weekly update)
+
+- Usage up, ledgers disagreeing: four earnings reports in four units, the unit of outbound, and agents that never reached checkout during peak season
+- Appendix A adds 18 sources (1-22 to 1-25 / 3-167 to 3-171 / 5-85 to 5-86 / 6-64 to 6-65 / 7-61 / 11-109 to 11-112), synced across both languages
+
 ## v1.0.13 (2026-11-29, weekly update)
 
 - Chapter 3 adds three sections: paid slots inside the AI answer (four sponsored product cards in one local query, 57% of AI Mode product links pointing to Google Shopping listing pages, and a hotel channel fee of about 12% through the Doubao entrance against about 8% on the main site); the five GEO group standards with three rounds of calibration (a domestic market of about RMB 3 billion, only 20.0% of brands reaching the high-visibility band on shortlist prompts, brand mentions correlating at 0.664 against 0.218 for backlinks); and a grouping of 1.27 million cold emails (AI-personalized openers at a 0.15% positive reply rate, pure templates at 0.56%)

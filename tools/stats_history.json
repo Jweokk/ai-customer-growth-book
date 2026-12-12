@@ -128,5 +128,15 @@
   "views_uniq_14d": 5,
   "cf_req_7d": 104025,
   "cf_uniq_7d": 3819
+ },
+ {
+  "date": "2026-12-13",
+  "stars": 2,
+  "clones_14d": 67,
+  "clones_uniq_14d": 48,
+  "views_14d": 9,
+  "views_uniq_14d": 5,
+  "cf_req_7d": 86317,
+  "cf_uniq_7d": 4495
  }
 ]

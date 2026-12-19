@@ -170,7 +170,13 @@ On December 2, 2026, Salesforce and OpenAI announced ChatGPTforce: the enhanced 
 
 **The buyer-side test therefore changes.** Do not ask whether the agent can edit an opportunity inside a conversation; ask three things: is the permission chain reused or rebuilt, are approval actions logged and auditable, and after the agent finishes, does the record contain the conclusion or the process.
 
-## 7.18 Summary
+## 7.18 After Seats: One Account Context and Two Kinds of Credits
+
+Sections 7.13 and 7.17 discussed CRM stepping back from the system of record. ZoomInfo's GTM One, generally available December 1, takes that one step further: three layers in one (data foundation, agents, workbench), centered on the GTM Context Graph — first-party data (CRM records, calls, emails, meeting notes) parsed with ZoomInfo's 100 million-plus companies, 500 million-plus contacts, and billions of signals into "one current view per account," based on 16 AI GTM-linkages patents, multi-source and human-researcher verification, and self-healing without maintenance. Agents are dispatched by outcome rather than task (e.g., "alert me when a champion changes jobs and give a plan for each of two accounts"), and every approval and edit writes back to the graph so the next round is better.
+
+The pricing and billing model deserves its own note, moving in the same direction as the post-seat price list in 4.13: seat licenses are gone, replaced by elastic billing — ZoomInfo credits (for data) and Workflow credits (for agent, app, and workflow actions), with packages from pure consumption to unlimited data access; data paid for once can be viewed, updated, and synced free for 12 months and reused by anyone on the platform ("leads pulled in March show the job change in July"), with admin per-user caps and organization-wide usage. It also disclosed GTM.AI as the headless layer (the home of API and MCP) connecting to the graph, already wired to Salesforce, HubSpot, Microsoft, Anthropic, OpenAI, Perplexity, and others. The vendor gave no performance numbers; whether an event-driven dynamic ICP actually lifts conversion needs later third-party verification<sup><a href="12-appendix-a-sources.md#7-62">[7-62]</a></sup> [official claims].
+
+## 7.19 Summary
 
 Three takeaways on the foundation:
 

@@ -205,6 +205,16 @@
 - <a id="3-174"></a>[3-174] Yibang Power (republished by Sina Tech): Xiaohongshu 2026 Seeding Awards: Queries Longer Than Nine Characters Up 17% Quarter over Quarter After Wendian Dian Went Live, Long-Tail Categories at 16%, Direct Messages Add One Lead per Five Users Contacted: https://finance.sina.com.cn/tech/roll/2026-08-07/doc-inimnvkm3120107.shtml
 - <a id="3-175"></a>[3-175] Marketing to China (GMA): WeChat Search as a Distribution Ledger: 27% of New Official-Account Followers and 20% of New Mini-Program Daily Actives, and the Xiaowei Agent That Finds Products in Mini-Programs and Pays: https://marketingtochina.com/how-to-use-wechat-search-seo/
 
+- <a id="3-176"></a>[3-176] DataForSEO (Search Insider 2026): Who Wins Visibility in AI Search: What 165 Million Real AI Answers Reveal — AI Overviews Cite Almost Every Time, More Than a Quarter of ChatGPT Answers Carry No Citation: https://dataforseo.com/blog/who-wins-visibility-in-ai-search-what-165m-real-ai-answers-reveal
+- <a id="3-177"></a>[3-177] Moz Blog: A 10,000-Prompt Moz Study: AI Citations Are a Map of Where to Be Mentioned, Not a Traffic Channel: https://moz.com/blog/study-opportunity-ai-citations
+- <a id="3-178"></a>[3-178] ET BrandEquity (reading Similarweb's The Digital Blind Spot): The Digital Blind Spot: About 65% of US Searches Were Zero-Click in 2026, and 63.2% of AI-Influenced Visits Are Still Booked to Search: https://brandequity.economictimes.indiatimes.com/news/digital/the-death-of-the-click/136746498
+- <a id="3-179"></a>[3-179] NewLife Marketing: A Reconciliation of 18 Studies: Google Still Sends Sites 190x the Traffic of ChatGPT, and AI Visitors Once Converted Below Organic Search in E-Commerce: https://newlifemarketing.ca/articles/ai-referral-traffic-2026/
+- <a id="3-180"></a>[3-180] Business Insider: Google Opens AI Click Data, Week One: Half of Sites See Higher CTR, but Total Traffic Still Leaks: https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12
+- <a id="3-181"></a>[3-181] GTM Tech Index: Scoring 147 AI SDR Vendors: 98 Disclose Agent Autonomy, Only 17 Say Whether Recipients Are Told "This Is AI": https://gtmtechindex.com/best-ai-sdr-agents
+- <a id="3-182"></a>[3-182] TMCnet (Actively AI press release): Actively AI Launches SalesBench: 28 Models, 275 Sales Tasks, No Model Above 56%, and Newer Versions Often Worse: https://www.tmcnet.com/usubmit/-newer-ai-models-getting-worse-sales-new-actively-/2026/12/08/10493069.htm
+- <a id="3-183"></a>[3-183] EtudeMR (market research industry watch): Synthetic Respondents in Autumn 2026: They Answer the Persona, Not the Person, and Cannot Replace Sampling Surveys: https://www.etudemr.com/home/lists/article_info?id=7&a_id=751
+- <a id="3-184"></a>[3-184] Gartner (press release, November 9, 2026): 42% of CMOs Are Monitoring and Correcting Brand Misinformation in AI-Generated Content: https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content
+
 ## Sources for Chapter 4
 - <a id="4-01"></a>[4-01] Bessemer Venture Partners (BVP Atlas): The AI Pricing and Monetization Playbook: How to Charge in a World Where Every Token Has a Cost (2026-02): https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook
 - <a id="4-02"></a>[4-02] Genrise: AI Shopping Assistants 2026: What Rufus, Sparky, ChatGPT, and Perplexity Mean for Brands: https://genrise.ai/insights/ai-shopping-assistants-future-ecommerce
@@ -261,6 +271,11 @@
 - <a id="4-51"></a>[4-51] 91APP Marketing Hub: Attribution Says It Made Money, Incrementality Says No Difference — Managing the Two Sets of Conclusions on Separate Tables: https://marketing.91app.com/attribution-vs-incrementality-conflict/
 - <a id="4-52"></a>[4-52] Sohu (industry observation): Tencent AIM+'s Division of Labor: Execution Goes to the System, with About 30% of Q1 2026 Ad Spend and Over 80% Customer Coverage in Q2: https://www.sohu.com/a/1094451426_723902
 - <a id="4-53"></a>[4-53] Tencent Ads (Product Express, vol. 66): Product Smart Delivery Goes Fully Live, Open Only to Direct-Purchase Sales and Only After a Cumulative Seven-Day Order Count Above 50: https://www.teng-ad.com/jd/5400.html
+
+- <a id="4-54"></a>[4-54] Peec AI: Fact-Checking 50,000 AI Claims: 38.5% of Contradictions with Official Statements Are About Price: https://peec.ai/blog/pricing-contradictions
+- <a id="4-55"></a>[4-55] Adweek Wire (impact.com research): 32% of AI-Active Shoppers Trust Brand Reputation More Than the AI Summary, but Brands Take the Blame When Recommendations Fail: https://www.adweek.com/adweek-wire/brand-reputation-sways-32-of-ai-active-shoppers-but-brands-get-blamed-when-recommended-products-fail/
+- <a id="4-56"></a>[4-56] Adobe (press release, December 16, 2026): Adobe Launches Personal Agent Optimization: Cyber Monday LLM Traffic Up 91% and Converting 72% Higher, but 1 in 10 Agent-Visited Pages and 1 in 8 Onsite Searches Error: https://news.adobe.com/news/2026/12/adobe-unveils-new-tools
+- <a id="4-57"></a>[4-57] Yahoo Finance: Costco Rewrites Product Pages to Be Read by LLMs: AI-Originated Traffic Grew Triple Digits for a Third Consecutive Quarter and Converts Higher: https://finance.yahoo.com/technology/article/agentic-shopping-gets-another-early-victory-at-costco-110000143.html
 
 ## Sources for Chapter 5
 - <a id="5-01"></a>[5-01] WeChat Official Account: 30-Day AI Practitioner | Day 14: AI + Operations Management (2) | Full-Lifecycle Customer Management: AI Automatically Maintains Existing Customers and Activates Repeat Purchases: https://mp.weixin.qq.com/s/xxx
@@ -352,6 +367,12 @@
 - <a id="5-85"></a>[5-85] Decagon (Checkatrade case study): Checkatrade's Voice Agent Handles 65% of Inbound Calls and Lifts Direct Resolution From 5% to 12%: https://decagon.ai/case-studies/checkatrade
 - <a id="5-86"></a>[5-86] NiCE (press release): EnBW Goes Live With NiCE Cognigy: Four Months to Production and 62% of Customer Contacts AI-Supported: https://www.nice.com/press-releases/enbw-goes-live-with-nice-cognigy-transforming-how-energy-providers-engage-with-customers
 
+- <a id="5-87"></a>[5-87] The National Law Review (Chat Data press release): California AB 1609 Takes Effect January 1: Businesses Above $500 Million in Revenue Must Offer Human Handoff on Every Channel, Connect Within 15 Minutes or Give an Appointment: https://natlawreview.com/press-releases/chat-data-expands-human-handoff-tools-ahead-californias-ab-1609
+- <a id="5-88"></a>[5-88] Cover News (Chinese: 封面新闻, via Sohu): 80% of Pre-Sales Inquiries Already Handled by AI Support: Human Handoff Hide-and-Seek, Over-Reaching AI Promises, and GB/T 47746—2026 Now in Force: https://www.sohu.com/a/1116508661_120952561
+- <a id="5-89"></a>[5-89] KBS News: South Korea's "AI Proxy Complaint Calls": Calling Support Centers Repeatedly at 1, 3, and 5 a.m., Pushing Agents Toward a Common Standard: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740998
+- <a id="5-90"></a>[5-90] Gradient Labs: Choosing Support Agents for Financial Services: First-Generation Deployments Stall at 60–65%, and Sierra Raised $1.75 Billion at a $30 Billion Valuation in November: https://gradient-labs.ai/guides/gradient-labs-vs-sierra
+- <a id="5-91"></a>[5-91] CX Today: Contact Center AI Moves from Overlay to Operating Model: Microsoft Embeds Its Workstation into Salesforce, MUFG Builds AI Service as Infrastructure: https://cxtoday.com/contact-center-ai-moves-from-overlay-to-operating-model
+
 ## Sources for Chapter 6
 - <a id="6-01"></a>[6-01] ChurnZero: 2025 Customer Revenue Leadership Study: NRR Stabilizes — How Team Composition and Tech Stack Correlate with NRR: https://churnzero.com/customer-success-leadership-study/
 - <a id="6-02"></a>[6-02] Greylock: The Rise of AI-Native User Research: From Scheduled Interviews to On-Demand Insights: https://greylock.com/blog/ai-user-research/
@@ -423,6 +444,8 @@
 
 - <a id="6-66"></a>[6-66] Coommit (compiling Gainsight Pulse, ChartMogul, ICONIQ, OpenView and HubSpot research): The 2026 Health-Score Crisis: 67% of Churned Accounts Were Still Green 30 Days Before Cancelling, Median NRR Down to 102%, Model Accuracy Around 40%: https://coommit.com/blog/customer-health-score-2026
 
+- <a id="6-67"></a>[6-67] Recurly: The 2026 State of Subscriptions Report: Nearly 1 in 4 New Signups Come from Former Subscribers, Pause-Instead-of-Cancel Usage Up 337% Year Over Year, and 3 in 4 Paused Users Return: https://recurly.com/content/state-of-subscriptions-report/
+
 ## Sources for Chapter 7
 - <a id="7-01"></a>[7-01] Tealium: 2025 State of the CDP Report: 92% of CDP Users Meet Their Goals and 84% Say the CDP Simplified AI Projects (Official Survey): https://tealium.com/resource/whitepaper/2025-state-of-the-cdp/
 - <a id="7-02"></a>[7-02] Osano: 2025 Marketing Data Privacy Compliance Guide: GDPR/CCPA Consent, Auditing, and Privacy-First Marketing (Practical Guide): https://www.osano.com/articles/marketing-data-privacy-guide
@@ -485,6 +508,8 @@
 - <a id="7-59"></a>[7-59] IT168: Tencent's Toast Launches on iOS: One Integration Distributes to Mini-Programs, QQ, Yuanbao, and HarmonyOS, with Submissions Including Agent Skill Definitions and Model-Call Declarations: https://m.it168.com/article_6939076.html
 - <a id="7-60"></a>[7-60] Sohu: The Agent Explosion: Who Will Build the Next App Store — Your Own Entrance Passes Freely, Everyone Else's Hits Authorization at Every Step: https://m.sohu.com/a/1105291167_115128/
 - <a id="7-61"></a>[7-61] Salesforce (press release): ChatGPTforce: CRM Becomes ChatGPT's Data Layer, and Sales Edits Opportunities Inside the Conversation: https://www.salesforce.com/au/news/press-releases/2026/12/03/chatgptforce-announcement/
+
+- <a id="7-62"></a>[7-62] ZoomInfo (press release): ZoomInfo Puts GTM One Into General Availability on December 1: The GTM Context Graph Merges CRM, Calls, Emails, and Data on 100 Million Organizations into One Account Context, and Seat Licensing Is Gone: https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-gtm-one
 
 ## Chapter 8 Sources
 - <a id="8-01"></a>[8-01] From 0 to 20 AI Agents in 10 Months: SaaStr’s Production-Deployment Playbook: https://www.saastr.com/from-zero-to-20-ai-agents-in-10-months-the-saastr-playbook-for-actually-deploying-ai-agents-that-work
@@ -561,6 +586,10 @@
 - <a id="8-71"></a>[8-71] Mindtickle: AI Role-Play Guide 2026: 40% Faster Onboarding and 35% Lower Training Cost, with One Customer Cutting Ramp from Seven Weeks to Four (citing McKinsey's 20%–30% and including the ROI formula): https://www.mindtickle.com/blog/ai-role-play-simulator-complete-guide/
 - <a id="8-72"></a>[8-72] Growth Hacker AI Weekly EP.76 (transcript of a talk at the Cuiniuhui AI practitioners' summit): Dify's Commercialization Lead: 601.8 Hours Transcribed, 253 Meeting Records, and 672 Recordings in a Year — Which Parts of B2B Selling AI Took Over: https://mp.weixin.qq.com/s?__biz=Mzg2NDA3NTExMA==&mid=2247487795&idx=1&sn=dab6cc704e3ba04f79713f56a960297b
 - <a id="8-73"></a>[8-73] Forrester: What Oracle's Layoffs Really Signal: Not AI Replacing People, but "Paying for Outcomes" Replacing "Paying for Effort": https://www.forrester.com/blogs/what-oracles-layoffs-really-signal-for-b2b-marketing-sales-and-revenue-operations/
+
+- <a id="8-74"></a>[8-74] The Geneva Association (December 10, 2026): Survey of 53 Insurers: 60% Have Agentic AI in Production or Scaling, Two-Thirds Report Positive Returns Mostly from Productivity, and 71% Stop at "Semi-Autonomous": https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance
+- <a id="8-75"></a>[8-75] Cognizant (investor relations press release): Cognizant and Google Cloud Bring Industry-Specific Agent Tuning: Small Models Pre-Label Support Recordings, Then 15,000 Domain Experts Calibrate: https://investors.cognizant.com/news-and-events/news/news-details/2026/Cognizant-collaborates-with-Google-Cloud-to-bring-industry-specific-intelligence-to-customer-experience-AI-agents/default.aspx
+- <a id="8-76"></a>[8-76] ISG: ISG's 2027 CMO Research Agenda: Fewer Than 10% of AI Work Is Fully Autonomous, and the Authorization Boundary Between Agents and People Is the Core Issue: https://isg-one.com/analyst-perspective/research-agenda-2027-whats-next-for-the-office-of-the-cmo
 
 ## Chapter 9 Sources
 - <a id="9-01"></a>[9-01] 2025 Year-End Recommendations for Intelligent AI Customer-Service Vendors: Focusing on Government/Enterprise and E-Commerce Scenarios: https://www.cnblogs.com/pinpaituijan/p/19351238
@@ -692,6 +721,9 @@
 - <a id="9-126"></a>[9-126] UXDA: AI in Banking 2026: 21 Real-World Case Studies — Wells Fargo's Fargo at 1 Billion Cumulative Interactions, BBVA's Ugi at 6.4 Million Monthly Interactions and 780,000 Proactive Alerts: https://www.theuxda.com/blog/ai-gold-rush-21-digital-banking-ai-case-studies-cx-transformation
 - <a id="9-127"></a>[9-127] Worxwide (citing 6sense and vendor cases): Account-Based Marketing for Manufacturing 2026: 94% of Buying Groups Finish Ranking Preferences Before First Contact, the Early Favorite Wins About 80%, and a Fastener Manufacturer Generates $181 Million in Pipeline: https://worxwide.com/insights/account-based-marketing-for-manufacturing/
 
+- <a id="9-128"></a>[9-128] AIM Media House (Deployed): 11 Bank and Insurance AI Deployments in 2026 With Hard Numbers: Wells Fargo's 50-Plus Agents Used 600,000 Times a Month, Bank of America's 130 Projects and $700 Million-Scale Gains, and Hippo's Expense Ratio from 52.0% to 41.7%: https://aimmediahouse.com/banking/11-bank-ai-deployments-that-paid-off-in-2026
+- <a id="9-129"></a>[9-129] Google Cloud (press release, December 15, 2026): Google Cloud Showcases 12 Retailers' Shopping Agents: Macy's Live in Four Weeks, About 4.75x Revenue per Visit, and THG's 1.9 Million Black Friday Messages: https://www.googlecloudpresscorner.com/2026-12-15-12-Days-of-Agentic-Shopping-How-Global-Retailers-Use-Google-Clouds-Gemini-for-Customer-Experience-to-Reinvent-the-Holiday-Customer-Journey
+
 ## Chapter 10 Sources
 - <a id="10-01"></a>[10-01] AI-Generated and Synthetic Content Must Carry Labels from September 1: China’s New AI Content-Compliance Rules Take Effect: http://www.ce.cn/xwzx/gnsz/gdxw/202509/t20250901_2460291.shtml
 - <a id="10-02"></a>[10-02] AI Outbound Calls Dial a Thousand Nuisance Calls a Day — Where Is the “Compliance Boundary”?: http://news.china.com.cn/2026-07/28/content_118621717.shtml
@@ -773,6 +805,10 @@
 - <a id="10-77"></a>[10-77] 36Kr (citing Morketing): Xiaohongshu Bans "Pure AI-Hosted Accounts": Full Automation of Registration, Publishing, and Interaction Leads to an Outright Ban: https://36kr.com/p/3718169027638660
 - <a id="10-78"></a>[10-78] EC100 (citing an Ocean Engine governance notice): Ocean Engine's Targeted Campaign Against AI-Driven Rule-Breaking Marketing: More Than 50,000 Ad Accounts Shut Down Across Three High-Frequency Violation Types: http://ec100.cn/detail--6663607.html
 - <a id="10-79"></a>[10-79] Sichuan Legal Daily Network (citing China Youth Daily and Guangming Online): "Virtual Experts" Roll Out at Scale: the "AI Generated" Label Can Be Unchecked at Export, and a Paid Membership Removes the Watermark: http://www.scfzw.com/lszx/2026-07-17/7931.html
+
+- <a id="10-80"></a>[10-80] Salt Security (Salt Labs): Salt Labs Breaks 20 Major-Brand Support Chatbots in a Week: All Four Prompt-Injection Techniques Succeeded, and Guardrails Are Not Security: https://salt.security/blog/why-ai-guardrails-arent-enough-lessons-from-breaking-20-guardrails-in-a-week
+- <a id="10-81"></a>[10-81] NY DFS (industry letter IL20261203): New York DFS Issues an RFI on Consumer-Facing Agentic AI: Reward Hacking, Auditability, and Agent Identity Are the Three Risks: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI
+- <a id="10-82"></a>[10-82] Wabery: WhatsApp's December Enforcement and the UK CMA's Interim Order: General-Purpose Personal Agents Are Cleared Out, Enterprise Support Bots Are Not Affected: https://wabery.com/blog/whatsapp-ai-agent-restrictions-december-2026/
 
 ## Chapter 11 Sources
 - <a id="11-01"></a>[11-01] 2025 Edelman Trust Barometer Special Report on Brands: Brand Trust Shifts “From We to Me”: https://www.edelman.com/trust/2025/trust-barometer/special-report-brands
@@ -892,6 +928,11 @@
 - <a id="11-113"></a>[11-113] Visa Inc. (press release, April 2, 2026): Visa Defines the Next Era of Commerce as AI Becomes the Customer: 71% of Enterprises Will Optimize Products for Agents, 88% Will Open Pricing and Inventory, Only 27% of Consumers Accept Unmetered Agent Spending: https://visa.gcs-web.com/news-releases/news-release-details/visa-defines-next-era-commerce-when-ai-becomes-customer
 - <a id="11-114"></a>[11-114] PayPal: Agentic Commerce Pulse Report: 498 US Merchants Surveyed, Awareness at 91%/97%/99%, One in Three Large Enterprises Says It Is Already Affecting Business: https://pep.paypal.com/us/brc/article/agentic-commerce-pulse-report-findings
 - <a id="11-115"></a>[11-115] NielsenIQ (July 30, 2026): 120 Million AI Pay Transactions in a Single Week, but Only 8% of Consumers Have Let AI Complete a Purchase: Influence Runs Ahead of Automation: https://nielseniq.com/global/en/news-center/2026/120-million-ai-pay-transactions-in-a-single-weekai-shopping-agents-move-from-theory-to-checkout/
+
+- <a id="11-116"></a>[11-116] GlobeNewswire (Basis Theory press release, via Markets Insider): Basis Theory's Agentic Commerce Consortium Grows to 62 Members One Year In: https://markets.businessinsider.com/news-release/2026/12/15/3421686/0/en/basis-theory-s-agentic-commerce-consortium-grows-to-62-members-as-ai-powered-commerce-enters-new-era-of-adoption-8xodaw
+- <a id="11-117"></a>[11-117] Constellation Research: AWS Bets That Agents Will Buy Enterprise Software: Marketplace Now Supports x402 Payments, and Procurement Departments Must Catch Up: https://www.constellationr.com/insights/news/aws-bets-ai-agents-will-buy-enterprise-software-power-procurement
+- <a id="11-118"></a>[11-118] IT Brief UK: OpenAI's Dots Lands in the UK: Tesco, John Lewis, M&S, and OpenTable Are the First Retail and Service Partners: https://itbrief.co.uk/story/openai-launches-dots-assistant-for-uk-chatgpt-users
+- <a id="11-119"></a>[11-119] The Next Web (citing Bloomberg): OpenAI: Bot Blocking of ChatGPT Agents by the Top 1,000 Sites Fell by More Than Half in November: https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved
 
 ## Narrative Sources (Stories Used Across Chapters)
 - <a id="12-01"></a>[12-01] “AI Is a People Problem, Not a Technology Problem”: Zapier CEO Wade Foster on the Post-GPT-4 “Code Red,” All-Company Hackathons, and More: https://betweentwocoos.com/wade-foster-why-ai-adoption-is-a-people-problem/

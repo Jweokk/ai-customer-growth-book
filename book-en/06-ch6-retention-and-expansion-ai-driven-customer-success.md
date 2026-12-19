@@ -212,7 +212,13 @@ Gainsight Pulse put it most directly in the first quarter of 2026: 67% of churne
 
 This is the same coin as the judgment in 6.13: green says the customer is using the product, not that the customer will stay.
 
-## 6.22 Summary
+## 6.22 Pause Before Cancel: +337% and Three-Quarters Return
+
+Sections 6.20 and 6.21 covered the autonomy ladder and early churn signals. Recurly's 2026 subscription report moves the retention lever from acquisition back to the base: across 76 million unique subscribers and 2,200 merchants worldwide, the acquisition rate held at about 3% and overall subscription growth slowed to 12.6%, yet former subscribers supplied nearly one-quarter of new signups, making win-back the main growth lever; meanwhile 52% of consumers cancelled at least one subscription in the past year, most often because they "didn't use it."
+
+"Pause before cancel" has become a standard tool: at merchants offering it, pause usage rose 337% year over year and three-quarters of paused users eventually returned; micro-subscriptions converted 13% of buyers into long-term subscribers; annual plans generate 50–60% higher revenue per subscriber than monthly. On the AI side, 43% of users now accept AI managing their subscriptions, with the highest acceptance for fraud prevention (56%) and content personalization (50%); 40% of enterprises already use AI for revenue recovery and churn prediction. The report's three narratives are funnel-to-lifecycle, loyalty-as-a-service (easy cancellation, transparent billing, and the pause option itself as a retention driver), and agentic AI moving from analysis to automatic execution. The action for growth teams is direct: build win-back and pause flows as a front-line channel, not a back-office support feature<sup><a href="12-appendix-a-sources.md#6-67">[6-67]</a></sup> [vendor benchmark data].
+
+## 6.23 Summary
 
 The AI transformation of retention and expansion is, at its core, customer success upgrading from "watching customers by hand" to "AI early warning + human judgment":
 

@@ -2,6 +2,17 @@
 
 This book is a "living book"—material keeps accumulating and the version keeps growing. This appendix records what each version updated and why.
 
+## v1.0.16 (2026-12-20, weekly update)
+
+- Chapter 3 adds "Three Ledgers of Visibility", "The AI Channel Ledger", "147 Vendors and 28 Models", and "Synthetic Respondents": across 165 million AI answers exposure and citation come apart; an 18-study reconciliation puts Google at 190x ChatGPT; only 12% of 147 AI SDR vendors disclose that outreach is AI; no model passes 56% on SalesBench
+- Chapter 4 adds "Price Is the Field AI Gets Wrong Most" and "Product Pages Written for Machines": 38.5% of contradictions across 50,000 AI claims are about price, Adobe measures 1 in 10 agent-visited pages and 1 in 8 onsite searches erroring, and Costco restructures pages without changing categories
+- Chapter 5 adds "Handoff Moves from Cost Line to Compliance Line", "The Same Ledger on the Chinese Side", and "First-Generation Agents Stuck at 60–65%": California AB 1609's 15 minutes and penalties, GB/T 47746—2026 against 985,900 consumer complaints, and Gradient Labs versus the operating-model fight
+- Chapter 6 adds "Pause Before Cancel": pause usage up 337% year over year, three-quarters return, and former subscribers supply nearly a quarter of new signups; Chapter 7 adds "After Seats": ZoomInfo's GTM One account context and two kinds of credits
+- Chapter 8 adds "Semi-Autonomy Is a Choice" and "Industry Tuning Runs on Experts and Small Models": 71% of 53 insurers stop at semi-autonomy, fewer than 10% of AI work is fully autonomous at ISG, and Cognizant's 15,000 experts annotate
+- Chapter 9 adds "New Industry Signals (XII)": hard numbers from 11 bank and insurance deployments and agent traffic at 12 retailers on Google Cloud
+- Chapter 10 adds "Guardrails Are Not Security" and "The Agent Identity Problem": Salt Labs breaks 20 support bots in a week, plus the NY DFS RFI and WhatsApp Article 4.7
+- Chapter 11 adds "The Agent's Entry Ticket": a 62-member consortium, AWS x402, OpenAI dots in the UK, and bot blocking of ChatGPT agents falling by more than half
+
 ## v1.0.15 (2026-12-13, weekly update)
 
 - Chapter 3 adds "Anatomy of a Loss": across 949 paired cited and uncited pages, 65.5% lost because the content did not match the question, 23.6% because machines could not read the page, and only 5.4% because the writing was weak; a Taiwan field test took website citation rate from 36% to 64%, and 12 of 34 answers that cited the site never named the brand

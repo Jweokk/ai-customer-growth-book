@@ -2,6 +2,15 @@
 
 This book is a "living book"—material keeps accumulating and the version keeps growing. This appendix records what each version updated and why.
 
+## v1.0.17 (2026-12-27, weekly update)
+
+- Chapter 3 adds "GEO Enters the Budget Table, and the Penalty Ledger", "How AI Gets Your Brand Wrong", and "The Second Retreat of the AI SDR, and the Roster Coaching Selects": a median GEO annual contract of RMB 300,000, four market estimates differing by 4.2x, Shanghai's first GEO compliance guideline and a RMB 1 million fine on CNBlogs; AI quotes every wrong price too low, changes brand ownership about 5% of the time when asked twice, and names brands with no stores in six countries; Ramp shuts down its in-house AI SDR (once 30% of pipeline), Artisan hires back one human BDR, AI sales coaching gains only on new hires (two months against 8–10), and show rates run 52% against 71% with a human confirmation step
+- Chapter 5 adds "The 4% ROI and the 1.8x Cost per Conversation": only 4% of support leaders hit expected AI ROI on Gartner's reading, a three-market IKEA A/B lifts containment 148% for 20% more repeat contacts and 1.8x conversation cost, Dianxiaomi served 300 million Double 11 inquiries, and support job postings fall 23% year over year
+- Chapter 6 adds "Sixty-Five Percent from Existing Customers, Six Percent Otherwise": Stripe's 100 fastest-growing AI companies see existing-customer spend up a median 65%, HubSpot wants to flip its resource split from 20% to 80% toward conversational customers, 28.3% of ChartMogul cohorts deviate by more than 50%, and at 68% of European vendors AI contributes no more than 10% of ARR
+- Chapter 10 adds "860,000 Fake Ordinary People, 300,000 Sympathy Videos, and a Fine That Landed on the Channel": Xiaohongshu handles 860,000 fake accounts in six months, the CAC removes 301,000-plus videos, IPVM investigates Spot AI's AEO campaign, and ten thousand programmatic pages yield three citations
+- Chapter 11 adds "Twenty Million Dollars on Black Friday, and the IETF Receipt": agents place about $20 million through Stripe Link over Black Friday weekend, the ChatGPT wallet launches, the IETF drafts verifiable receipts for agentic commerce, and seven domestic personal agents are put through a real purchase task
+- Appendix A adds 39 sources (3-185 to 3-199 / 5-92 to 5-97 / 6-68 to 6-72 / 10-83 to 10-88 / 11-120 to 11-126), synced across both languages
+
 ## v1.0.16 (2026-12-20, weekly update)
 
 - Chapter 3 adds "Three Ledgers of Visibility", "The AI Channel Ledger", "147 Vendors and 28 Models", and "Synthetic Respondents": across 165 million AI answers exposure and citation come apart; an 18-study reconciliation puts Google at 190x ChatGPT; only 12% of 147 AI SDR vendors disclose that outreach is AI; no model passes 56% on SalesBench

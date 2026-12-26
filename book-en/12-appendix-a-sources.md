@@ -215,6 +215,22 @@
 - <a id="3-183"></a>[3-183] EtudeMR (market research industry watch): Synthetic Respondents in Autumn 2026: They Answer the Persona, Not the Person, and Cannot Replace Sampling Surveys: https://www.etudemr.com/home/lists/article_info?id=7&a_id=751
 - <a id="3-184"></a>[3-184] Gartner (press release, November 9, 2026): 42% of CMOs Are Monitoring and Correcting Brand Misinformation in AI-Generated Content: https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content
 
+- <a id="3-185"></a>[3-185] 36Kr (Xinmei): How Much Will Brands Spend to Be Recommended by AI?: https://36kr.com/p/4123227934855176
+- <a id="3-186"></a>[3-186] Xinmei daybreak (via Sina Finance): GEO Gets Its Own Line in 2027 Budgets: Median Annual Contract RMB 300,000, RMB 1–2 Million in Autos and Education: https://www.163.com/dy/article/LESTC3M305568W0A.html
+- <a id="3-187"></a>[3-187] ITHome (reprinting the December update of the 2026 China GEO Industry White Paper): Four Definitions of the Same Market Differ 4.2x; Acceptance Clauses Can Be Copied into Contracts: https://www.ithome.com/1/047/172.htm
+- <a id="3-188"></a>[3-188] CCIDnet: A Three-Level Framework for Verifying GEO Results and the Four-Piece Recalculation Kit: https://www.ccidnet.com/cpfwyjs/1134095.jhtml
+- <a id="3-189"></a>[3-189] Shanghai Municipal Administration for Market Regulation: Shanghai Compliance Guideline for Commercial Generative Engine Optimization Activities (2026 Edition): http://scjgj.sh.gov.cn/210/20261209/2c984ad6a21a8c5901a258c51c284b1a.html
+- <a id="3-190"></a>[3-190] Phoenix (citing the Xihu District, Hangzhou market regulator's penalty notice): CNBlogs Fined RMB 1 Million for GEO Poisoning: 1.7 Million Paid Advertorials in 13 Months, Over RMB 5 Million in Revenue: https://ishare.ifeng.com/c/s/8yxlXIuttVH
+- <a id="3-191"></a>[3-191] ChannelLife US: Firon Finds Every Wrong Shopify Price AI Engines Quote Is Too Low: https://channellife.news/story/ai-tools-understate-shopify-brand-prices-firon-finds
+- <a id="3-192"></a>[3-192] LLMtel: Ask the Same Question Twice and about 5% of the Time AI Changes Who Owns the Brand: https://www.llmtel.com/research/shopping-answer-index/2026/november/brand-facts-asked-twice/
+- <a id="3-193"></a>[3-193] PPC Land: Google AI Names Chick-fil-A in Six Countries That Have None: https://ppc.land/googles-ai-names-chick-fil-a-in-six-countries-that-have-none-2/
+- <a id="3-194"></a>[3-194] eMarketer (citing McKinsey and XEO360 analysis): Your Brand's AI Visibility May Be Funnelling Traffic to Competitors: https://www.emarketer.com/content/could-your-brand-s-ai-visibility-benefit-your-competitors
+- <a id="3-195"></a>[3-195] ProspectDesk: Ramp Shuts Down Its In-House AI SDR (Once 30% of Pipeline), Citing Tool Commoditization and Cold Outbound Fatigue: https://www.prospectdesk.ai/blog/best-ai-sdr-tools
+- <a id="3-196"></a>[3-196] Something Inc.: Artisan, Which Said "Stop Hiring Humans", Hired a Human BDR Two Years Later: https://somethinginc.com/blog/ai-sdr-artisan-hires-human-bdr/
+- <a id="3-197"></a>[3-197] CIENCE Programmable Revenue: The Evidence on AI Sales Coaching: Two Months for New Reps Against 8–10, Almost No Gain Past One Year: https://www.cience.com/programmable-revenue/issue-24/ai-sales-coaching-new-rep-ramp/
+- <a id="3-198"></a>[3-198] Cornell Chronicle (reporting an SSRN working paper): A Cornell Field Experiment: AI Role-Play Training Retains More Hires, but Those Retained Are More Introverted and Less Conscientious: https://news.cornell.edu/index.php/stories/2026/12/sales-training-ai-creates-efficient-introverted-workplace
+- <a id="3-199"></a>[3-199] Christopher S. Penn: When AI SDRs Should Hand Off to Humans: The 52% versus 71% Show-Rate Gap: https://www.christopherspenn.com/2026/12/you-ask-i-answer-ai-sdr-handoff-threshold/
+
 ## Sources for Chapter 4
 - <a id="4-01"></a>[4-01] Bessemer Venture Partners (BVP Atlas): The AI Pricing and Monetization Playbook: How to Charge in a World Where Every Token Has a Cost (2026-02): https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook
 - <a id="4-02"></a>[4-02] Genrise: AI Shopping Assistants 2026: What Rufus, Sparky, ChatGPT, and Perplexity Mean for Brands: https://genrise.ai/insights/ai-shopping-assistants-future-ecommerce
@@ -373,6 +389,13 @@
 - <a id="5-90"></a>[5-90] Gradient Labs: Choosing Support Agents for Financial Services: First-Generation Deployments Stall at 60–65%, and Sierra Raised $1.75 Billion at a $30 Billion Valuation in November: https://gradient-labs.ai/guides/gradient-labs-vs-sierra
 - <a id="5-91"></a>[5-91] CX Today: Contact Center AI Moves from Overlay to Operating Model: Microsoft Embeds Its Workstation into Salesforce, MUFG Builds AI Service as Infrastructure: https://cxtoday.com/contact-center-ai-moves-from-overlay-to-operating-model
 
+- <a id="5-92"></a>[5-92] CX Today: Gartner Finds Only 4% of Support Leaders Hit Expected AI ROI While AI Takes 12% of Service Budgets: https://cxtoday.com/contact-center-ai-spend-now-faces-the-real-trust-test
+- <a id="5-93"></a>[5-93] arXiv (Ingka Group authors): A Two-Week A/B in Three IKEA Markets: Agentic Voice Support Lifts Containment 148% at the Cost of 20% More Repeat Contacts and 1.8x Conversation Cost: https://arxiv.org/html/2612.30628v1
+- <a id="5-94"></a>[5-94] 100EC: AI Support at Four E-commerce Platforms: Dianxiaomi Served 300 Million Inquiries over Double 11, 100 Million Fully Automated; IDC Puts the Market at RMB 7.19 Billion, Up 55.3%: https://www.100ec.cn/detail--6667230.html
+- <a id="5-95"></a>[5-95] China Entrepreneur magazine (via PE Daily): "Transfer to a Human" Becomes a Discipline: Intelligent Customer Service Passes RMB 60 Billion, Support Job Postings Down 23%, and Those Who Stay Teach AI to Replace Them: https://news.pedaily.cn/202612/573667.shtml
+- <a id="5-96"></a>[5-96] Shaqiu Think Tank: 2026 China Support Agents in Practice: Five Maturity Levels, Seven Evaluation Dimensions, Ten Cases (Kuaishou, Huolala, Huazhu, Haier Consumer Finance): https://www.shaqiu.cn/zhiku/market/2026-11fzm9r-mxd4s5wz
+- <a id="5-97"></a>[5-97] Tencent Cloud Developer Community: The Hidden Cost of Speech-to-Speech: Behind a 44.9% Resolution Rate, the Handoff Holds Only One Line — "Customer Sentiment: Negative": https://cloud.tencent.com.cn/developer/article/2802619
+
 ## Sources for Chapter 6
 - <a id="6-01"></a>[6-01] ChurnZero: 2025 Customer Revenue Leadership Study: NRR Stabilizes — How Team Composition and Tech Stack Correlate with NRR: https://churnzero.com/customer-success-leadership-study/
 - <a id="6-02"></a>[6-02] Greylock: The Rise of AI-Native User Research: From Scheduled Interviews to On-Demand Insights: https://greylock.com/blog/ai-user-research/
@@ -445,6 +468,12 @@
 - <a id="6-66"></a>[6-66] Coommit (compiling Gainsight Pulse, ChartMogul, ICONIQ, OpenView and HubSpot research): The 2026 Health-Score Crisis: 67% of Churned Accounts Were Still Green 30 Days Before Cancelling, Median NRR Down to 102%, Model Accuracy Around 40%: https://coommit.com/blog/customer-health-score-2026
 
 - <a id="6-67"></a>[6-67] Recurly: The 2026 State of Subscriptions Report: Nearly 1 in 4 New Signups Come from Former Subscribers, Pause-Instead-of-Cancel Usage Up 337% Year Over Year, and 3 in 4 Paused Users Return: https://recurly.com/content/state-of-subscriptions-report/
+
+- <a id="6-68"></a>[6-68] Stripe: Stripe's 100 Fastest-Growing AI Companies: Median Spend from Existing Customers Up 65% Against 6% for 3,500 Others: https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data
+- <a id="6-69"></a>[6-69] Yahoo Finance: HubSpot's CEO Would Flip the Resource Split from 20% to 80% Toward Customers Reached via Claude, ChatGPT, or Breeze: https://finance.yahoo.com/technology/articles/hubspot-ceo-software-becomes-arms-170537939.html
+- <a id="6-70"></a>[6-70] ChartMogul: Testing the LTV Formula on 35,512 Real Cohorts: 28.3% Deviate by More Than 50%: https://chartmogul.com/reports/saas-ltv-report/
+- <a id="6-71"></a>[6-71] GP Bullhound: European SaaS 2026: 94% Ship AI Features, but at 68% of Companies AI Contributes No More Than 10% of ARR: https://www.gpbullhound.com/articles/gp-bullhound-releases-the-fifth-edition-of-its-european-saas-report-for-2026/
+- <a id="6-72"></a>[6-72] ITHome (translating Fortune's coverage of an NBER paper): The AI Subscription Ledger Across 174 Million Cards: Only 2.9% of Americans Have Paid, and One-Year Retention at the Big Four Runs 20%–45%: https://www.163.com/dy/article/LDJ4E38V0511B8LM.html
 
 ## Sources for Chapter 7
 - <a id="7-01"></a>[7-01] Tealium: 2025 State of the CDP Report: 92% of CDP Users Meet Their Goals and 84% Say the CDP Simplified AI Projects (Official Survey): https://tealium.com/resource/whitepaper/2025-state-of-the-cdp/
@@ -810,6 +839,13 @@
 - <a id="10-81"></a>[10-81] NY DFS (industry letter IL20261203): New York DFS Issues an RFI on Consumer-Facing Agentic AI: Reward Hacking, Auditability, and Agent Identity Are the Three Risks: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI
 - <a id="10-82"></a>[10-82] Wabery: WhatsApp's December Enforcement and the UK CMA's Interim Order: General-Purpose Personal Agents Are Cleared Out, Enterprise Support Bots Are Not Affected: https://wabery.com/blog/whatsapp-ai-agent-restrictions-december-2026/
 
+- <a id="10-83"></a>[10-83] JW View: Xiaohongshu Handles 860,000 Fake "Ordinary People" Accounts in Six Months: Nearly 5,000 Account Dealers Frozen, 112 MCNs Penalized, 3 Expelled: https://www.jwview.com/jingwei/html/12-14/700524.shtml
+- <a id="10-84"></a>[10-84] Cyberspace Administration of China: CAC Closes Its Campaign Against Fake Personas in Short Video: 301,000-Plus Videos Removed, 64,000-Plus Accounts Handled; AI Digital Humans Faking Hardship to Sell Named: https://gzwxb.gov.cn/context/contextId/217445
+- <a id="10-85"></a>[10-85] IPVM: IPVM Investigation: Spot AI Runs an AEO Campaign to Manipulate AI Search Answers, Including $300 Demo Payments: https://ipvm.com/reports/spot-ai-ai-search
+- <a id="10-86"></a>[10-86] Crescive: Ten Thousand Template Pages, Three Citations: Programmatic SEO Is Stuck Inside AI Answers: https://www.crescive.ai/blog/a-thousand-programmatic-pages-wont-buy-you-a-single-ai-citation
+- <a id="10-87"></a>[10-87] SaaS Link Building: John Mueller Says Three Public Databases Plus an LLM Layer Is Not Useful Programmatic Content; 59 of 110 Results Across 10 Queries Were Template Pages: https://saaslinkbuilding.com/blog/mueller-programmatic-content-llm-databases/
+- <a id="10-88"></a>[10-88] ACM AIES 2026: An AIES Paper Reviews 63 Synthetic Persona Studies: Wide Variation in Representativeness, No Transparency Path: https://dl.acm.org/doi/10.1609/aies.v8i1.36553
+
 ## Chapter 11 Sources
 - <a id="11-01"></a>[11-01] 2025 Edelman Trust Barometer Special Report on Brands: Brand Trust Shifts “From We to Me”: https://www.edelman.com/trust/2025/trust-barometer/special-report-brands
 - <a id="11-02"></a>[11-02] Analysis of 680 Million AI Citations: ChatGPT, Google AI Overviews, and Perplexity Cite in Completely Different Ways — “AI Search”: https://www.leapd.ai/blog/ai-visibility/how-chatgpt-google-ai-overviews-and-perplexity-source-information-in-2026
@@ -933,6 +969,14 @@
 - <a id="11-117"></a>[11-117] Constellation Research: AWS Bets That Agents Will Buy Enterprise Software: Marketplace Now Supports x402 Payments, and Procurement Departments Must Catch Up: https://www.constellationr.com/insights/news/aws-bets-ai-agents-will-buy-enterprise-software-power-procurement
 - <a id="11-118"></a>[11-118] IT Brief UK: OpenAI's Dots Lands in the UK: Tesco, John Lewis, M&S, and OpenTable Are the First Retail and Service Partners: https://itbrief.co.uk/story/openai-launches-dots-assistant-for-uk-chatgpt-users
 - <a id="11-119"></a>[11-119] The Next Web (citing Bloomberg): OpenAI: Bot Blocking of ChatGPT Agents by the Top 1,000 Sites Fell by More Than Half in November: https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved
+
+- <a id="11-120"></a>[11-120] Proof (citing The New York Times): AI Agents Placed About $20 Million in Black Friday Orders Through Stripe Link: https://www.proof.com/blog/ai-agents-black-friday-link
+- <a id="11-121"></a>[11-121] OpenAI: The ChatGPT Wallet Launches: A New Standard for Agent Payments: https://openai.com/index/introducing-chatgpt-wallet/
+- <a id="11-122"></a>[11-122] IETF: IETF Draft: Verifiable Receipts for Agentic Commerce (SCITT Profile): https://mailarchive.ietf.org/arch/msg/i-d-announce/AYyaby7qjAa6E61WgtLLCFRz3Fw/
+- <a id="11-123"></a>[11-123] CNBC TV18: Razorpay Launches ACE: 5,000+ Brands on ChatGPT and Claude, Cross-Brand UPI Checkout in One Payment: https://www.cnbctv18.com/technology/want-to-shop-through-chatgpt-claude-razorpay-connects-5000-brands-to-ai-assistants-20058291.htm
+- <a id="11-124"></a>[11-124] Tencent News (Cover News): Ant Group's Lingguang Connects 16 Alipay Merchant Mini-Programs Including Luckin and KFC: https://news.qq.com/rain/a/20261208A0DU0X00
+- <a id="11-125"></a>[11-125] Jiemian News (Dingjiao One): Testing Seven Domestic Personal Agents: They Reach the Checkout Counter but Cannot Yet Buy a Sofa Cover: https://www.jiemian.com/article/15453017.html
+- <a id="11-126"></a>[11-126] Sohu (Shanghai Securities News): Agentic Payments Are Here, Why Are Banks Hesitating?: https://www.sohu.com/a/1108603478_260616
 
 ## Narrative Sources (Stories Used Across Chapters)
 - <a id="12-01"></a>[12-01] “AI Is a People Problem, Not a Technology Problem”: Zapier CEO Wade Foster on the Post-GPT-4 “Code Red,” All-Company Hackathons, and More: https://betweentwocoos.com/wade-foster-why-ai-adoption-is-a-people-problem/
